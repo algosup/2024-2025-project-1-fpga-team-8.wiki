@@ -31,4 +31,7 @@
 1. Verify the Go Board is correctly connected
 2. Reupload the game
 
+
+## Further Assistance 
+
 If you're still experiencing issues or have discovered other problems, our team is here to help with further troubleshooting. You can reach us through: https://github.com/algosup/2024-2025-project-1-fpga-team-8/issues
