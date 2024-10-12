@@ -1,3 +1,5 @@
+# How Do I Setup Frogger
+
 This guide will help you set up and start playing the Frogger FPGA game. Follow these simple steps to get started:
 
 1. **Download the Game Files**:
