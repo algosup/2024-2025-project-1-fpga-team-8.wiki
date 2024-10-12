@@ -7,3 +7,8 @@ Frogger became immensely popular due to its simple yet addictive gameplay and ha
 For many, Frogger represents one of the earliest video games that blended fast reflexes, timing, and strategy. Its influence has been seen in countless later games that involve timing-based challenges and obstacle navigation.
 
 
+<div align="center">
+
+![image](https://github.com/user-attachments/assets/c4e5459a-5508-4177-b6eb-140f0b551b48)
+
+</div>
