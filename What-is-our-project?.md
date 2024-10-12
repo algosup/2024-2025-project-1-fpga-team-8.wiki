@@ -1,0 +1,3 @@
+# Project Overview 
+
+"Frogger FPGA" is a project aimed at creating a fun and interactive Frogger game using FPGA technology and Verilog programming language. In this classic arcade-style game, a player guides a frog across a busy road filled with moving cars and navigates a river with logs and other obstacles. The goal is to reach the other side while avoiding hazards safely. This project prioritizes an engaging gaming experience while also showcasing the power of FPGA for real-time applications.
