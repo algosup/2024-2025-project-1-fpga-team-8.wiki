@@ -1,1 +1,3 @@
-Welcome to the 2024-2025-project-1-fpga-team-8 wiki!
+# Welcome to the Frogger FPGA Team 8 wiki!
+
+This wiki guides you among tips, set up instructions and FAQs.
