@@ -3,6 +3,7 @@
 ## First Ever Go Board Setup 
 
 If you are using the Go Board for the first time, we recommend you to head to the official nandland website, you will find detailed instructions and assistance to set your Go Board: https://nandland.com/set-up-apio-fpga-build-and-program/ 
+
 This guide will walk you through the installation of the required tools and initial configuration of the Go Board to ensure everything works properly before you start playing.
 
 
