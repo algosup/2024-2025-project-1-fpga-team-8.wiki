@@ -1,11 +1,11 @@
 # Troubleshooting 
 
-## Go Board is not connecting to my computer: 
+## Go Board is not connecting to my computer
 1. Verify your computer is on.
 2. Ensure the mini-USB cable is securely connected and the Go Board is recognized. 💡The three first LEDs should be on.
 3. Ensure the Go Board is set up correctly on your computer with the proper drivers installed.
 
-## LEDs are not litting up: 
+## LEDs are not litting up 
 1. Verify the Go Board is correctly connected. 
 2. Ensure the game is powered on.
 3. Try re-uploading the game to the Go Board.
