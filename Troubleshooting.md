@@ -31,6 +31,15 @@
 1. Verify the Go Board is correctly connected
 2. Reupload the game
 
+## Characters disappears
+1. Verify the Go Board is correctly connected.
+2. Close the game.
+3. Launch the game.
+
+
+## Nandland website
+
+If you wish to have more information about the Go Board or set it up for more projects, please visit the [nandland](https://nandland.com/the-go-board/) website.
 
 ## Further Assistance 
 
