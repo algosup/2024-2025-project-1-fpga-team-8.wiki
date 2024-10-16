@@ -9,4 +9,4 @@ This wiki serves as your comprehensive guide to the Frogger FPGA project. Here, 
 
 Whether you're new to FPGA programming or just looking for some tips, this wiki will guide you through each step of the process. Dive in and start exploring!
 
-/!\ This Wiki is still on work in progress, and you might not find all the information you'd wish to. Please be patient, our team is working on adding more details to the wiki. Thank you. 
+⚠️ This Wiki is still on work in progress, and you might not find all the information you'd wish to. Please be patient, our team is working on adding more details to the wiki. Thank you. 
