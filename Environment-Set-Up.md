@@ -6,7 +6,7 @@ Follow these steps to set up the Go Board for playing the FPGA Froggo game
 - Click on **Releases**.
 - Download the **Source code** and unzip it.
 - Open the **downloaded file** by clicking on it.
-- Navigate to the **setup** folder
+- Navigate to the **setup** folder.
 - Run the setup prompt for your **Operating System:**
 > - On Mac: [mac-installer.sh](https://github.com/algosup/2024-2025-project-1-fpga-team-8/blob/bash/setup/mac-installer.sh) 
 > - On Windows: [windows-installer.cmd](https://github.com/algosup/2024-2025-project-1-fpga-team-8/blob/bash/setup/windows-installer.cmd)
