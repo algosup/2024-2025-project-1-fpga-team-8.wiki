@@ -13,6 +13,7 @@ If you've encountered a problem that our team couldn't troubleshoot, and you can
 
 </div>
 5. Fill in the necessary information in the provided fields, making sure to include as **much detail** as possible.
+
 6.Once completed, click **Submit** to create your issue.
 
 Our team will review the issue and assist you in resolving it as soon as possible.
