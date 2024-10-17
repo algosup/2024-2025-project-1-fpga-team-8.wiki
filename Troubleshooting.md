@@ -36,6 +36,10 @@
 2. Close the game.
 3. Launch the game.
 
+## Characters disappears
+1. Verify the Go Board is correctly connected.
+2. Close the game.
+3. Launch the game.
 
 ## Nandland website
 
