@@ -12,6 +12,8 @@ Follow these steps to set up the Go Board for playing the FPGA Froggo game
 > - On Windows: [windows-installer.cmd](https://github.com/algosup/2024-2025-project-1-fpga-team-8/blob/bash/setup/windows-installer.cmd)
 > - On Linux: [linux-installer.bash](https://github.com/algosup/2024-2025-project-1-fpga-team-8/blob/bash/setup/linux-installer.bash)
 
-These setup files run the necessary command to set up the right environment to play the game on the FPGA. 
+These setup files run the necessary command to set up the right environment to play the game on the FPGA.
+
 They essentially download **Python** and **APIO**.
+
 If you encounter any issue visit the [Troubleshooting section](https://github.com/algosup/2024-2025-project-1-fpga-team-8/wiki/Troubleshooting).
