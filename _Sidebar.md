@@ -1,0 +1,7 @@
+* [Home](https://github.com/algosup/2024-2025-project-1-fpga-team-8/wiki)
+* [What is Frogger?](https://github.com/algosup/2024-2025-project-1-fpga-team-8/wiki/What-is-Frogger-%3F)
+* [What is our Project?](https://github.com/algosup/2024-2025-project-1-fpga-team-8/wiki/What-is-our-project%3F)
+* [What is the Go Board?](https://github.com/algosup/2024-2025-project-1-fpga-team-8/wiki/What-is-the-Go-Board%3F)
+* [Environment Set Up](https://github.com/algosup/2024-2025-project-1-fpga-team-8/wiki/Environment-Set-Up)
+* [Troubleshooting](https://github.com/algosup/2024-2025-project-1-fpga-team-8/wiki/Troubleshooting)
+* [How To Report An Issue](https://github.com/algosup/2024-2025-project-1-fpga-team-8/wiki/How-To-Report-An-Issue)
